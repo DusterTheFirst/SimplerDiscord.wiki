@@ -1,1 +1,1 @@
-good luck :P
+If any of the information is unclear, ***please*** DM @DusterTheFirst#4191
