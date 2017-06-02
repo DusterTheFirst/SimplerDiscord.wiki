@@ -6,7 +6,7 @@
     ```js
     var Commands = new SimplerDiscord.CommandHandler("d!", { color: undefined, notfound: true }, 5000);
     ```
-    [*Documentaton*](CommandHandler#Constructor)
+    [*Documentaton*](CommandHandler#constructor)
     <br>
 2. **Create commands**
 
@@ -14,7 +14,7 @@
     var PingCommand = new SimplerDiscord.Command("ping", null, "Ping the bot", Ping);
     var EchoCommand = new SimplerDiscord.Command("echo", true, "Echo the string", Echo);
     ```
-    [*Documentation*](Command)
+    [*Documentation*](Command#constructor)
     <br>
 3. **Regester the commands **
 
@@ -22,7 +22,7 @@
     Commands.regester(PingCommand, "Utility Commands");
     Commands.regester(EchoCommand, "Fun Commands");
     ```
-    [*Documentation*](CommandHandler)
+    [*Documentation*](CommandHandler#regester)
 
     
 
