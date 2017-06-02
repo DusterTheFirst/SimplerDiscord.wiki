@@ -14,7 +14,7 @@
     ```
     [*Documentation*](Command#constructor)
     <br>
-3. **Regester the commands **
+3. **Regester the commands**
 
     ```js
     Commands.regester(PingCommand, "Utility Commands");
