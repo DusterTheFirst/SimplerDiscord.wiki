@@ -4,25 +4,22 @@ Welcome to the documentation of Simpler Discord.
 
 ## Getting Started
 
-* [Basics]()
-* [Commands]()
-* [Message replys]()
-* [CLI commands]()
-* [Deleting/Randomising messages]()
-* [Rate limits]()
+```js
+const SimplerDiscord = require("Simpler-Discord");
+```
 
-
-* [Emoji and Mentions]()
+* [Basics](Basics.md)
 
 ## Documentation
 
-* [Command Handler]()
-* [Logger Command Handler]()
-* [Message Handler]()
+* [Command Handler](./DOC/CommandHandler.md)
+* [Logger Command Handler](./DOC/LoggerCommandHandler.md)
+* [Message Handler](./DOC/LoggerCommandHandler.md)
 
 
 * [Command]()
 * [Mention]()
+* [Emoji]()
 
 
 * [Better Logger]()
