@@ -1,7 +1,7 @@
 ### Commands
 1. **Create the command handler**
 
-    ```diff
+    ```js
     var Commands = new SimplerDiscord.CommandHandler("d!", { color: undefined, notfound: true }, 5000);
     ```
     [*Documentaton*](CommandHandler#constructor)
