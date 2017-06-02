@@ -12,9 +12,9 @@ const SimplerDiscord = require("Simpler-Discord");
 
 ## Documentation
 
-* [Command Handler](./DOC/CommandHandler.md)
-* [Logger Command Handler](./DOC/LoggerCommandHandler.md)
-* [Message Handler](./DOC/LoggerCommandHandler.md)
+* [Command Handler](CommandHandler)
+* [Logger Command Handler](DOC/LoggerCommandHandler.md)
+* [Message Handler](DOC/LoggerCommandHandler.md)
 
 
 * [Command]()
