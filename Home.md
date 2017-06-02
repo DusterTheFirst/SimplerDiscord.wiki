@@ -1,14 +1,14 @@
 ![Simpler Discord](http://i.imgur.com/ypJWwIr.png)
 
-Welcome to the documentation of Simpler Discord.
-
-## Getting Started
-
 ```js
 const SimplerDiscord = require("Simpler-Discord");
 ```
 
-* [Basics](Basics)
+Welcome to the documentation of Simpler Discord.
+
+## Getting Started
+
+* [Getting Started](GettingStarted)
 
 ## Documentation
 
