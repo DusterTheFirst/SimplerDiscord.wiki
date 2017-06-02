@@ -1,5 +1,3 @@
-# Getting Started
-
 ### Commands
 1. **Create the command handler**
 
@@ -24,7 +22,15 @@
     ```
     [*Documentation*](CommandHandler#regester)
 
-    
+4. **Run the commands**
+
+    ```js
+        client.on('message', msg => {
+            Commands.handle(msg);
+            Messages.handle(msg);
+        })
+    ```
+    [*Documentation*](CommandHandler#hanlde)
 
 ### Message replys
 
