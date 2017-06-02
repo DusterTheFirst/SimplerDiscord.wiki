@@ -1,11 +1,12 @@
 ### Commands
-##### 1. Create the command handler
+1. #### Create the command handler
 
-    [```js
+    ```js
     var Commands = new SimplerDiscord.CommandHandler("d!", { color: undefined, notfound: true }, 5000);
-    ```](CommandHandler)
+    ```
+    [Documentaton](CommandHandler)
     <br>
-##### 2. Create commands
+2. #### Create commands
 
     [```js
     var PingCommand = new SimplerDiscord.Command("ping", null, "Ping the bot", Ping);
