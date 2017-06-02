@@ -8,13 +8,13 @@ Welcome to the documentation of Simpler Discord.
 const SimplerDiscord = require("Simpler-Discord");
 ```
 
-* [Basics](Basics.md)
+* [Basics](Basics)
 
 ## Documentation
 
 * [Command Handler](CommandHandler)
-* [Logger Command Handler](DOC/LoggerCommandHandler.md)
-* [Message Handler](DOC/LoggerCommandHandler.md)
+* [Logger Command Handler](LoggerCommandHandler)
+* [Message Handler](LoggerCommandHandler)
 
 
 * [Command]()

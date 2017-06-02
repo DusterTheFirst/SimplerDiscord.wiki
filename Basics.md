@@ -3,14 +3,14 @@
 
     [```js
     var Commands = new SimplerDiscord.CommandHandler("d!", { color: undefined, notfound: true }, 5000);
-    ```](./DOC/CommandHandler.md)
+    ```](CommandHandler)
     <br>
 ##### 2. Create commands
 
     [```js
     var PingCommand = new SimplerDiscord.Command("ping", null, "Ping the bot", Ping);
     var EchoCommand = new SimplerDiscord.Command("echo", true, "Echo the string", Echo);
-    ```](./DOC/CommandHandler.md)
+    ```](CommandHandler)
     
 
 ### Message replys
