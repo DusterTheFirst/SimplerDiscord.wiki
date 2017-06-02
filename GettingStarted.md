@@ -25,10 +25,10 @@
 4. **Run the commands**
 
     ```js
-        client.on('message', msg => {
-            Commands.handle(msg);
-            Messages.handle(msg);
-        })
+    client.on('message', msg => {
+        Commands.handle(msg);
+        Messages.handle(msg);
+    })
     ```
     [*Documentation*](CommandHandler#hanlde)
 
